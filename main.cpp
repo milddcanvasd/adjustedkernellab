@@ -28,20 +28,31 @@ void balanced_sum() {
     (void)balanced;
 }
 
+void count_zeros() {
+    int n = 102030;
+    int zeros = 0;
+    while (n > 0) { if (n % 10 == 0) zeros += 1; n /= 10; }
+    (void)zeros;
+}
+
+void power_of_two() {
+    unsigned int n = 64u;
+    bool is_power = (n != 0u) && ((n & (n - 1u)) == 0u);
+    (void)is_power;
+}
+
 extern "C" int amber_compass();
-extern "C" void eager_lantern();
-extern "C" void golden_ripple();
-extern "C" void lunar_grove();
-extern "C" void still_boulder();
+extern "C" void hidden_lantern();
+extern "C" void hidden_crescent();
 
 int main() {
     merge_text();
     integer_sqrt();
     square_value();
     balanced_sum();
-    eager_lantern();
-    golden_ripple();
-    lunar_grove();
-    still_boulder();
+    count_zeros();
+    power_of_two();
+    hidden_lantern();
+    hidden_crescent();
     return amber_compass();
 }
